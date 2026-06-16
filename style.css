@@ -1,0 +1,7 @@
+
+body{font-family:Arial,sans-serif;margin:0;background:#eef7ee;color:#1b1b1b}
+.hero{padding:60px;text-align:center;background:linear-gradient(135deg,#1B5E20,#4CAF50);color:white}
+nav a{margin:8px;color:white;text-decoration:none;font-weight:bold}
+.cards{display:flex;gap:20px;padding:30px;flex-wrap:wrap;justify-content:center}
+.card{background:white;padding:20px;border-radius:16px;box-shadow:0 4px 12px rgba(0,0,0,.15);width:250px}
+.page{padding:40px}
